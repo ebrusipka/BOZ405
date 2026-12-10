@@ -73,10 +73,34 @@ Mikro Akademi, Word, PowerPoint ve Excel programlarına yönelik temel dijital b
 
 Prototipin küçük bir kullanıcı grubuyla test edilmesi; video anlaşılabilirliği, görevi tamamlama süresi, doğru işlem adımları, ön test-son test performansı, erişilebilirlik ve kullanıcı memnuniyeti gibi ölçütlerle değerlendirilmesi öngörülmektedir. Tasarım Tabanlı Araştırma (DBR) yaklaşımı doğrultusunda tasarım, uygulama, değerlendirme ve yeniden tasarım döngüsü izlenecektir. Testler ve veri toplama tamamlanmadan öğrenme başarısına ilişkin kesin bir sonuç ileri sürülmeyecektir.
 
-## Kaynakça (APA 7)
+## 7. KAYNAKÇA
 
-Projenin ayrıntılı akademik kaynakçası, **Mikro Öğrenme ile Dijital Becerilerin Geliştirilmesi – Literatür Taraması, Etik Analiz ve Alan Araştırması** başlıklı proje belgesinde sunulmaktadır.
+Alias, N. F., & Abdul Razak, R. (2025). Revolutionizing learning in the digital age: A systematic literature review of microlearning strategies. *Interactive Learning Environments, 33*(1), 1–21. https://doi.org/10.1080/10494820.2024.2331638
 
-## Kaynakça (IEEE)
+Balasundaram, S., Mathew, J., & Nair, S. (2024). Microlearning and learning performance in higher education: A post-test control group study. *Journal of Learning for Development, 11*(1). https://doi.org/10.56059/JL4D.V11I1.752
 
-IEEE biçimindeki ayrıntılı kaynakça da proje literatür taraması belgesinde sunulmaktadır.
+Brame, C. J. (2016). Effective educational videos: Principles and guidelines for maximizing student learning from video content. *CBE—Life Sciences Education, 15*(4), es6. https://doi.org/10.1187/cbe.16-03-0125
+
+Bregar, L., & Dominko Baloh, J. (2022). How useful is microlearning for higher education? *Studies in Adult Education and Learning, 28*(1), 73–93. https://doi.org/10.4312/as/10563
+
+Corbeil, J. R., Tufan, D., & Corbeil, M. E. (2023). The effect of microlearning and multimedia design on knowledge and skills acquisition of students in e-courses. *Issues in Information Systems, 24*(1), 342–355. https://doi.org/10.48009/1_iis_2023_129
+
+Denojean-Mairet, M., López-Pernas, S., Agbo, F. J., & Tedre, M. (2024). A literature review on the integration of microlearning and social media. *Smart Learning Environments, 11*, Article 46. https://doi.org/10.1186/s40561-024-00334-5
+
+Giurgiu, L. (2017). Microlearning an evolving elearning trend. *Scientific Bulletin, 22*(1), 18–23. https://doi.org/10.1515/bsaft-2017-0003
+
+Guo, P. J., Kim, J., & Rubin, R. (2014). How video production affects student engagement: An empirical study of MOOC videos. In *Proceedings of the First ACM Conference on Learning @ Scale* (pp. 41–50). ACM. https://doi.org/10.1145/2556325.2566239
+
+Mayer, R. E. (2021). Evidence-based principles for how to design effective instructional videos. *Journal of Applied Research in Memory and Cognition, 10*(2), 229–240. https://doi.org/10.1016/j.jarmac.2021.03.007
+
+Monib, W. K., Qazi, A., & Apong, R. A. (2025). Microlearning beyond boundaries: A systematic review and a novel framework for improving learning outcomes. *Heliyon, 11*(2), e41413. https://doi.org/10.1016/j.heliyon.2024.e41413
+
+Noetel, M., Griffith, S., Delaney, O., Sanders, T., Parker, P., del Pozo Cruz, B., & Lonsdale, C. (2021). Video improves learning in higher education: A systematic review. *Review of Educational Research, 91*(2), 204–236. https://doi.org/10.3102/0034654321990713
+
+Sankaranarayanan, R., Yang, M., & Kwon, K. (2025). Exploring the role of a microlearning instructional approach in an introductory database programming course: An exploratory case study. *Journal of Computing in Higher Education, 37*(3), 831–864. https://doi.org/10.1007/s12528-024-09408-2
+
+Thillainadesan, J. (2022). When I say … microlearning. *Medical Education, 56*(10). https://doi.org/10.1111/medu.14848
+
+Yao, S.-Y., & Ho, Y. Y. (2025). Evaluating the usefulness of microlearning to adult students in higher education: An empirical study in Singapore. *Adult Learning, 36*(3), 162–175. https://doi.org/10.1177/10451595241280672
+
+Zarshenas, L., Mehrabi, M., Karamdar, L., Keshavarzi, M. H., & Keshtkaran, Z. (2022). The effect of micro-learning on learning and self-efficacy of nursing students: An interventional study. *BMC Medical Education, 22*, Article 664. https://doi.org/10.1186/s12909-022-03726-8
