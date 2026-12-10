@@ -7,85 +7,76 @@
 **Proje:** Mikro Akademi  
 **Yıl:** 2026
 
-## Proje Hakkında
+## 1. Giriş ve araştırmanın amacı
 
-Mikro Akademi, Microsoft Word, PowerPoint ve Excel programlarının temel kullanım becerilerini kısa, hedefe odaklanan ve uygulamalı eğitim videolarıyla desteklemeyi amaçlayan bir mikro öğrenme projesidir.
+Dijital beceriler, öğrencilerin akademik ve mesleki yaşamlarında önemli bir yere sahiptir. Microsoft Word, PowerPoint ve Excel gibi ofis programları yaygın olarak kullanılmasına rağmen kullanıcılar bu programlardaki belirli işlemleri gerçekleştirmekte zorlanabilmekte veya ihtiyaç duydukları bilgiye uzun eğitim içerikleri içinde ulaşamayabilmektedir.
 
-Projenin çıkış noktası, bu ofis programlarının akademik ve mesleki yaşamda yaygın kullanılmasına rağmen kullanıcıların belirli işlemleri yaparken zorlanabilmesi ve uzun eğitim içerikleri içinde ihtiyaç duydukları bilgiye hızlıca ulaşamayabilmesidir. Mikro Akademi, bu ihtiyaca her videoda tek bir beceriye odaklanan, adım adım ilerleyen ve izleyiciyi uygulama yapmaya teşvik eden içeriklerle yanıt vermeyi hedefler.
+Mikro öğrenme, belirli bir öğrenme hedefine odaklanan kısa ve küçük bilgi birimleriyle öğrenme yaklaşımıdır. Mikro Akademi projesi, bu yaklaşımı kullanarak Word, PowerPoint ve Excel programlarının temel kullanım becerilerini kısa, anlaşılır ve uygulamalı eğitim videolarıyla desteklemeyi amaçlamaktadır. Eğitim videolarının Mikro Akademi YouTube kanalı üzerinden sunulması planlanmaktadır.
 
-Eğitim videolarının Mikro Akademi YouTube kanalı üzerinden sunulması planlanmaktadır.
+Projenin öncelikli hedef kitlesi üniversite öğrencileridir. Bunun yanında lise öğrencileri, öğretmen adayları ve dijital ofis becerilerini geliştirmek isteyen diğer kullanıcılar da hedef kitle kapsamındadır.
 
-## Amaç ve Hedef Kitle
+Araştırmanın/projenin temel amacı, mikro öğrenme yaklaşımıyla hazırlanan uygulamalı videoların kullanıcıların dijital ofis becerilerini geliştirme sürecinde nasıl kullanılabileceğini incelemek ve kullanıcı geri bildirimleri doğrultusunda içerikleri iyileştirmektir.
 
-Projenin temel amacı, kullanıcıların günlük akademik ve mesleki yaşamlarında ihtiyaç duyabilecekleri dijital ofis becerilerini geliştirmelerine yardımcı olmaktır.
+## 2. Literatür taraması ve kaynak değerlendirmeleri
 
-Öncelikli hedef kitle üniversite öğrencileridir. Bunun yanında Word, PowerPoint ve Excel kullanımını geliştirmek isteyen lise öğrencileri, öğretmen adayları ve diğer kullanıcılar da hedef kitle kapsamındadır.
+Projenin literatür temeli mikro öğrenme, video tabanlı öğrenme, çoklu ortam öğrenmesi ve bilişsel yük konularındaki akademik çalışmalara dayanmaktadır. Literatürde kısa içeriklerin tek başına etkili öğrenmeyi garanti etmediği; açık öğrenme hedeflerinin, uygun öğretim tasarımının, anlaşılır anlatımın ve uygulama fırsatlarının önemli olduğu vurgulanmaktadır.
 
-## İçerik Alanları
+### 2.1. Mikro öğrenme ve video tabanlı öğrenme
 
-Kanal içerikleri üç ana başlık altında düzenlenir:
+Mikro öğrenme, kapsamı sınırlandırılmış bir öğrenme hedefine yönelik kısa içerikler sunar. Mikro Akademi'de her video tek bir beceriye odaklanacak; örneğin Word'de sayfa numarası ekleme, PowerPoint'te görsel hizalama veya Excel'de temel formülleri kullanma gibi belirli işlemler adım adım ele alınacaktır.
 
-| Program | Örnek konu ve beceriler | Öğrenme hedefi |
-|---|---|---|
-| **Microsoft Word** | Yazı tipi ve paragraf biçimlendirme, başlık stilleri, sayfa numarası ekleme, tablo oluşturma | Belgeleri düzenli ve okunabilir hazırlayabilme |
-| **Microsoft PowerPoint** | Slayt ekleme, tema seçme, görsel ekleme ve hizalama, geçişleri kullanma | Amaca uygun ve anlaşılır sunular hazırlayabilme |
-| **Microsoft Excel** | Hücre biçimlendirme, TOPLA ve ORTALAMA formülleri, sıralama, filtreleme, grafik oluşturma | Verileri düzenleyebilme ve temel işlemleri yapabilme |
+### 2.2. Yapay zekâ destekli öğretim videoları
 
-## Mikro Öğrenme Video Yapısı
+Proje kapsamında dijital eğitim içeriklerinin hazırlanmasında kullanılabilecek teknolojik araçlar değerlendirilecektir. Yapay zekâ destekli araçlardan yararlanılması durumunda oluşturulan metin, görsel ve anlatım içerikleri doğruluk, açıklık ve öğrenme hedefine uygunluk bakımından kontrol edilecektir. Yapay zekâ çıktıları doğrudan ve kontrol edilmeden eğitim materyali olarak kullanılmayacaktır.
 
-Her video tek bir öğrenme kazanımına odaklanacak şekilde tasarlanır. Önerilen video akışı şöyledir:
+### 2.3. Çoklu ortam öğrenmesi ve bilişsel yük
 
-1. Öğrenme hedefinin açıklanması
-2. İşlemin gerçek program ekranında gösterilmesi
-3. Adımların sade ve anlaşılır bir anlatımla açıklanması
-4. Tamamlanmış örneğin gösterilmesi
-5. İzleyicinin aynı işlemi denemesi için kısa bir uygulama görevi
-6. Kontrol sorusu veya kısa değerlendirme
+Eğitim videolarında ekran görüntüsü, sesli anlatım ve gerekli görsel vurgular birbiriyle uyumlu kullanılacaktır. Gereksiz metin ve görsel yoğunluğundan kaçınılacak; menü, düğme ve hücre gibi önemli alanlar gerektiğinde vurgulanacaktır. Böylece kullanıcının dikkatini ilgili işlem üzerinde tutmak ve içeriği takip etmesini kolaylaştırmak hedeflenmektedir.
 
-Videolar kısa tutulurken işlemin anlaşılması için gerekli adımlar korunur. Önemli menü, düğme ve hücreler görsel olarak vurgulanır; sesli anlatım ekrandaki işlemle eş zamanlı ilerler.
+### 2.4. Hafıza, hatırlama ve dikkat
 
-## Prototip ve Teknik Yaklaşım
+Videoların sonunda kısa kontrol soruları veya uygulama görevleri sunulması planlanmaktadır. Kullanıcının izlediği işlemi kendisinin denemesi ve temel bilgileri hatırlamaya çalışması desteklenecektir. Video süresi ve anlatım hızı, içeriğin anlaşılmasını sağlayacak biçimde düzenlenecektir.
 
-Prototip, **Medium Fidelity (dijital taslak)** ve sınırlı işlevsel prototip yaklaşımının birleşimi olarak planlanmıştır. Kanal ana sayfası, oynatma listeleri, video kapakları ve açıklama alanları dijital taslakta gösterilir. İşlevsel bölüm ise YouTube kanalında yayımlanacak örnek eğitim videolarından oluşur.
+## 3. Kaynakların ortak bulguları ve farklılıkları
 
-İçerik üretim süreci şu aşamalardan oluşur:
+İncelenen literatürün ortak noktası, eğitim içeriğinin yalnızca kısa olmasının öğrenme için yeterli olmadığıdır. Öğrenme hedefinin açık olması, içeriğin doğru ve anlaşılır sunulması, görsel ve işitsel unsurların dengeli kullanılması ve öğrenene uygulama fırsatı verilmesi önem taşımaktadır.
 
-- Hedef kullanıcı ihtiyacının ve konu kapsamının belirlenmesi
-- Her video için tek ve ölçülebilir bir öğrenme hedefi yazılması
-- Kısa senaryo ve ekran akışının hazırlanması
-- Ekran kaydı ve seslendirmenin yapılması
-- Kurgu, altyazı, kapak ve açıklama bilgilerinin eklenmesi
-- YouTube'a yükleme ve bağlantıların kontrol edilmesi
+Çalışmalar yöntem ve odak bakımından farklılaşabilmektedir. Bazıları mikro öğrenmenin farklı eğitim ortamlarındaki kullanımına, bazıları video tasarımına, bazıları ise çoklu ortam öğrenmesi ve bilişsel yüke odaklanmaktadır. Bu nedenle kaynakların bulguları kendi yöntem ve kapsamları dikkate alınarak değerlendirilmelidir.
 
-Proje; mevcut bilgisayar, internet bağlantısı, ücretsiz veya erişilebilir ekran kayıt ve video düzenleme araçları ile YouTube'un yayın altyapısından yararlanacak şekilde tasarlanmıştır.
+Mikro Akademi'de izlenme sayısı tek başına öğrenme başarısı olarak kabul edilmeyecektir. Video sonrası sorular, uygulama görevleri ve kullanıcı geri bildirimleri birlikte değerlendirilerek içeriklerin geliştirilmesi amaçlanmaktadır.
 
-## Test, Değerlendirme ve Geliştirme
+## 4. Etik değerlendirme
 
-Prototipin hedef kitleden seçilecek küçük bir kullanıcı grubuyla test edilmesi planlanmaktadır. Değerlendirmede video anlaşılabilirliği, görevi tamamlama süresi, doğru işlem adımları, ön test-son test performansı, videoya erişim ve kullanıcı memnuniyeti gibi ölçütlerden yararlanılacaktır.
+### 4.1. Rıza ve gönüllü katılım
 
-Tasarım Tabanlı Araştırma (DBR) yaklaşımı doğrultusunda süreç; tasarım, uygulama, değerlendirme ve yeniden tasarım döngüsüyle ilerleyecektir. Kullanıcı geri bildirimlerine göre video süresi ve anlatım hızı, ekran görünürlüğü, altyazı ve öğrenme kontrolü gibi alanlarda iyileştirmeler yapılması öngörülmektedir.
+Prototipin test edilmesi ve kullanıcı görüşlerinin alınması aşamasında katılımcılara çalışmanın amacı ve kapsamı açıklanacaktır. Katılım gönüllülük esasına dayanacak ve gerekli durumlarda bilgilendirilmiş onam alınacaktır.
 
-**Not:** Testler ve veri toplama tamamlanmadan öğrenme başarısına ilişkin sonuç elde edildiği ileri sürülmeyecektir. Planlanan test ölçütleri gerçekleşmiş bulgular değil, prototip değerlendirme kriterleridir.
+### 4.2. Gizlilik ve kişisel verilerin korunması
 
-## Literatür ve Etik Çerçeve
+Araştırma amacı için gerekli olmayan kişisel bilgiler toplanmayacaktır. Kullanıcı geri bildirimleri değerlendirilirken gizlilik ve veri güvenliği gözetilecek; sonuçlar paylaşılırken katılımcıların kimliğini ortaya çıkarabilecek bilgilere yer verilmeyecektir.
 
-Projenin literatür temeli mikro öğrenme, çevrim içi video kullanımı, çoklu ortam öğrenmesi ve bilişsel yük konularındaki akademik çalışmalara dayanmaktadır. Literatür, kısa olmanın tek başına etkili öğrenmeyi garanti etmediğini; açık öğrenme hedeflerinin, uygun öğretim tasarımının, anlaşılır anlatımın ve uygulama fırsatlarının önemli olduğunu göstermektedir.
+### 4.3. Çıkar çatışması ve tarafsızlık
 
-İçerik üretimi ve olası kullanıcı araştırmalarında aşağıdaki etik ilkeler gözetilecektir:
+Prototip değerlendirmesinde olumlu ve olumsuz kullanıcı görüşleri birlikte ele alınacaktır. Projenin sonuçları önceden belirlenmiş bir başarı beklentisine göre değil, elde edilen geri bildirim ve değerlendirme verilerine göre raporlanacaktır.
 
-- Katılımın gönüllü olması ve bilgilendirilmiş onam alınması
-- Araştırma amacı için gerekli olmayan kişisel verilerin toplanmaması
-- Verilerin gizliliğinin ve güvenliğinin korunması
-- Görsel, müzik, metin ve diğer materyallerin telif ve lisans koşullarına uyulması
-- Akademik kaynakların doğru biçimde gösterilmesi
-- Olası sponsorluk veya çıkar ilişkilerinin açıkça belirtilmesi
-- Erişilebilir yazı boyutu, renk karşıtlığı, ses ve mümkün olduğunda altyazı kullanılması
+### 4.4. Yapay zekâ doğruluğu ve telif
 
-## Proje Belgeleri
+Eğitim içeriklerinde kullanılan bilgilerin doğruluğu kontrol edilecek; yararlanılan akademik kaynaklar belirtilecektir. Görsel, müzik, metin ve diğer materyallerin telif ve lisans koşullarına uyulacaktır. Yapay zekâ araçlarından yararlanılması durumunda bu kullanım konusunda şeffaf olunacaktır.
 
-- **Mikro Öğrenme ile Dijital Becerilerin Geliştirilmesi – Literatür Taraması, Etik Analiz ve Alan Araştırması**
-- **Mikro Akademi – Prototip Planı**
+## 5. Literatür tarama yöntemi
 
-## Kaynakça ve Akademik Dayanak
+Literatür taraması; mikro öğrenme, yükseköğretimde mikro öğrenme, eğitim videoları, video tabanlı öğrenme, çoklu ortam öğrenmesi ve bilişsel yük konularına odaklanmaktadır. Projeyle ilişkili akademik yayınlar konuya katkıları ve kapsamları doğrultusunda değerlendirilmiş; literatürden elde edilen çerçeve video içeriklerinin tasarımında dikkate alınmıştır. Ayrıntılı kaynak değerlendirmeleri ve kaynakça proje literatür taraması belgesinde sunulmaktadır.
 
-Projenin literatür taramasında mikro öğrenme, yükseköğretimde mikro öğrenme, sosyal medya ve eğitim videoları, çoklu ortam öğrenmesi ve bilişsel yük alanlarındaki akademik yayınlar incelenmiştir. Ayrıntılı kaynakça, literatür taraması belgesinde sunulmaktadır.
+## 6. Sonuç
+
+Mikro Akademi, Word, PowerPoint ve Excel programlarına yönelik temel dijital becerileri kısa ve uygulamalı eğitim videolarıyla desteklemeyi amaçlamaktadır. Her videonun tek bir öğrenme hedefine odaklanması, işlemlerin program ekranında adım adım gösterilmesi ve video sonunda uygulama veya kontrol sorusu sunulması planlanmaktadır.
+
+Prototipin küçük bir kullanıcı grubuyla test edilmesi; video anlaşılabilirliği, görevi tamamlama süresi, doğru işlem adımları, ön test-son test performansı, erişilebilirlik ve kullanıcı memnuniyeti gibi ölçütlerle değerlendirilmesi öngörülmektedir. Tasarım Tabanlı Araştırma (DBR) yaklaşımı doğrultusunda tasarım, uygulama, değerlendirme ve yeniden tasarım döngüsü izlenecektir. Testler ve veri toplama tamamlanmadan öğrenme başarısına ilişkin kesin bir sonuç ileri sürülmeyecektir.
+
+## Kaynakça (APA 7)
+
+Projenin ayrıntılı akademik kaynakçası, **Mikro Öğrenme ile Dijital Becerilerin Geliştirilmesi – Literatür Taraması, Etik Analiz ve Alan Araştırması** başlıklı proje belgesinde sunulmaktadır.
+
+## Kaynakça (IEEE)
+
+IEEE biçimindeki ayrıntılı kaynakça da proje literatür taraması belgesinde sunulmaktadır.
